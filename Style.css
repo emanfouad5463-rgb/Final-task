@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -6,50 +7,51 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f6f5fa;
-    color: #1e1b2e;
+    background-color: #f4f6f5;
+    color: #1a2421;
     line-height: 1.75;
-    padding: 28px 16px;
+    padding: 30px 16px;
 }
 
-.layout-box {
-    max-width: 840px;
+.yassin-shell {
+    max-width: 860px;
     margin: 0 auto;
 }
 
-.head-card {
-    background-color: #4c1d95;
+.yassin-banner {
+    background-color: #14453d;
     color: #ffffff;
-    padding: 32px 22px;
-    border-radius: 12px;
-    text-align: center;
+    padding: 32px 24px;
+    border-radius: 16px;
     margin-bottom: 24px;
+    border-bottom: 5px solid #e09f3e;
 }
 
-.pill {
+.yassin-sec {
     display: inline-block;
-    background-color: rgba(255, 255, 255, 0.16);
-    color: #ede9fe;
+    background-color: #e09f3e;
+    color: #1a2421;
+    font-weight: bold;
+    font-size: 0.85rem;
     padding: 4px 14px;
     border-radius: 999px;
-    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+.yassin-banner h1 {
+    font-size: 2rem;
     margin-bottom: 10px;
 }
 
-.head-card h1 {
-    font-size: 2rem;
-    margin-bottom: 8px;
+.yassin-author {
+    font-size: 1.1rem;
+    color: #d8f3dc;
+    margin-bottom: 20px;
 }
 
-.owner-name {
-    color: #ddd6fe;
-    font-size: 1rem;
-    margin-bottom: 18px;
-}
-
-button {
-    background-color: #eab308;
-    color: #1e1b2e;
+.yassin-trigger button {
+    background-color: #ffffff;
+    color: #14453d;
     font-weight: bold;
     font-size: 1rem;
     padding: 10px 24px;
@@ -58,46 +60,51 @@ button {
     cursor: pointer;
 }
 
-button:hover {
-    background-color: #ca8a04;
+.yassin-trigger button:hover {
+    background-color: #e6f4ea;
 }
 
-#kareemMsg {
+#yassinGreeting {
     margin-top: 14px;
     font-size: 1.08rem;
     font-weight: bold;
-    color: #fef08a;
+    color: #fde68a;
 }
 
-.topic-card {
+.yassin-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.yassin-box {
     background-color: #ffffff;
     padding: 24px;
     border-radius: 12px;
-    margin-bottom: 18px;
-    border-bottom: 4px solid #4c1d95;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    border-right: 5px solid #14453d;
+    box-shadow: 0 3px 10px rgba(20, 69, 61, 0.06);
 }
 
-.topic-card h2 {
-    color: #4c1d95;
+.yassin-box h2 {
+    color: #14453d;
     font-size: 1.35rem;
     margin-bottom: 10px;
 }
 
-.topic-card p {
+.yassin-box p {
     font-size: 1.05rem;
 }
 
 img {
     max-width: 100%;
     height: auto;
-    border-radius: 8px;
+    border-radius: 10px;
     margin-top: 14px;
 }
 
-.end-note {
+.yassin-footer {
     text-align: center;
-    color: #6b7280;
+    color: #5a6b66;
     font-size: 0.9rem;
-    margin-top: 24px;
+    margin-top: 26px;
 }
